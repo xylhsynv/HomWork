@@ -1,0 +1,73 @@
+/* MODERN CSS RESET */
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Margin sıfırlama */
+* {
+  margin: 0;
+}
+
+/* Body ayarları */
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Media elementləri */
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+/* Form elementləri */
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* Text overflow fix */
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+/* Root stacking context */
+#root,
+#__next {
+  isolation: isolate;
+}
+
+/* List stilini sil */
+ul,
+ol {
+  list-style: none;
+}
+
+/* Linklər */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Button reset */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
